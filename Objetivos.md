@@ -1,8 +1,8 @@
-Objetivo general:
+## Objetivo general:
 
 Divulgar la información acerca del emprendimiento "RELLENITOS".
 
-Objetivos específicos : 
+## Objetivos específicos : 
 
 * Investigar
 
