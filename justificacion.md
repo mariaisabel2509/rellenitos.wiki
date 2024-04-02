@@ -1,0 +1,1 @@
+Proponemos lograr un alcance con este proyecto para tener exito en este y a futuro lograr un alcance mas grande este producto es poco vendido y puede ser que se pegue mas rapido de lo esperado
